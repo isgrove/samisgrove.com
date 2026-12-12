@@ -2,5 +2,6 @@
 .amp
 .wrangler
 node_modules
+resume
 wrangler.jsonc
 .assetsignore
