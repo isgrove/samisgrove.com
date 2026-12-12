@@ -5,96 +5,98 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Sam Isgrove</title>
+	<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="style.css">
 	<link rel="icon" href="/assets/favicon.ico">
 </head>
 
 <body>
+	<header>
+		<img class="painting"
+			src="/assets/img/monet-parc-monceau-1200.webp"
+			srcset="/assets/img/monet-parc-monceau-800.webp 800w,
+					/assets/img/monet-parc-monceau-1200.webp 1200w,
+					/assets/img/monet-parc-monceau-1600.webp 1600w"
+			sizes="(max-width: 680px) 92vw, 640px"
+			width="1600" height="533"
+			fetchpriority="high"
+			alt="Claude Monet, Landscape: The Parc Monceau. A sunlit Paris park with a pink flowering shrub, tall poplars and a pale townhouse behind the trees.">
+		<h1>Sam Isgrove</h1>
+	</header>
+
 	<main>
-		<section class="about">
-			<h1>Sam Isgrove</h1>
-			<p>
-				Current:
+		<section>
+			<h2>Current</h2>
 			<ul>
 				<li>
-					<p>
-						Looking for work
-						(<a href="/assets/Sam_Isgrove_Resume_2026.pdf">resume</a>)
-					</p>
+					<span class="what">Looking for work</span>
+					<span class="when"><a href="/assets/Sam_Isgrove_Resume_2026.pdf">Résumé</a></span>
 				</li>
 				<li>
-					<p>
-						Founding Father at
-						<a class="favicon" href="https://matchamonday.net/">Matcha Monday</a>
-						(Sydney, NSW), 2023 – Present
-					</p>
+					<span class="what"><a class="favicon" href="https://matchamonday.net/">Founding Father at Matcha Monday</a></span>
+					<span class="when">2023 – Present</span>
+					<span class="detail">Sydney, NSW</span>
 				</li>
 			</ul>
-			</p>
-			<p>
-				Previous:
+		</section>
+
+		<section>
+			<h2>Previous</h2>
 			<ul>
 				<li>
-					<p>
-						Software Engineer at
-						<a class="favicon" href="https://api-docs.monoova.com/">Monoova</a>
-						(Sydney, NSW), Jul 2025 – Jul 2026
-					</p>
+					<span class="what"><a class="favicon" href="https://api-docs.monoova.com/">Software Engineer at Monoova</a></span>
+					<span class="when">Jul 2025 – Jul 2026</span>
+					<span class="detail">Sydney, NSW</span>
 				</li>
 				<li>
-					<p>
-						Software Engineer at
-						<a class="favicon" href="https://www.dekkosecure.com/security/">Dekko Secure</a>
-						(Sydney, NSW), Jun 2021 – Jul 2025
-					</p>
+					<span class="what"><a class="favicon" href="https://www.dekkosecure.com/security/">Software Engineer at Dekko Secure</a></span>
+					<span class="when">Jun 2021 – Jul 2025</span>
+					<span class="detail">Sydney, NSW</span>
 				</li>
 			</ul>
-			</p>
-			<p>
-				Projects:
+		</section>
+
+		<section>
+			<h2>Projects</h2>
 			<ul>
 				<li>
-					<p>
-						<a class="favicon" href="https://prospero.sh/">Prospero</a>,
-						end-to-end encrypted, post-quantum file storage with private search, Nov 2026 – Present
-					</p>
+					<span class="what"><a class="favicon" href="https://prospero.sh/">Prospero</a></span>
+					<span class="when">Nov 2026 – Present</span>
+					<span class="detail">End-to-end encrypted, post-quantum file storage with private search.</span>
 				</li>
 				<li>
-					<p>
-						<a class="favicon" href="https://art-explore.com/">Art Explore</a>,
-						explore 1.6M+ public-domain artworks from 50+ collections, Nov 2026 – Present
-					</p>
+					<span class="what"><a class="favicon" href="https://art-explore.com/">Art Explore</a></span>
+					<span class="when">Nov 2026 – Present</span>
+					<span class="detail">Explore 1.6M+ public-domain artworks from 50+ collections.</span>
 				</li>
 				<li>
-					<p>
-						<a class="favicon" href="https://github.com/isgrove/chat.nvim">chat.nvim</a>,
-						AI coding in Neovim across OpenAI, Anthropic and Azure, 2024 – 2025
-					</p>
+					<span class="what"><a class="favicon" href="https://github.com/isgrove/chat.nvim">chat.nvim</a></span>
+					<span class="when">2024 – 2025</span>
+					<span class="detail">AI coding in Neovim across OpenAI, Anthropic and Azure.</span>
 				</li>
 				<li>
-					<p>
-						<a class="favicon" href="https://github.com/isgrove/bit-services-project">BIT Services</a>,
-						job management system for clients, contractors and staff (ASP.NET and WPF), 2022
-					</p>
+					<span class="what"><a class="favicon" href="https://github.com/isgrove/bit-services-project">BIT Services</a></span>
+					<span class="when">2022</span>
+					<span class="detail">Job management system for clients, contractors and staff (ASP.NET and WPF).</span>
 				</li>
 			</ul>
-			</p>
 		</section>
 	</main>
 
 	<footer>
-		<section class="webring">
-			<section class="webring-info">
-				<a class="webring-index" href="https://matchamonday.net">Matcha Monday Webring</a>
-			</section>
-
-			<section class="webring-picker">
-				<span id="previous"><i>Loading...</i></span>
-				<div class="divider"></div>
-				<span id="next"><i>Loading...</i></span>
-			</section>
-		</section>
-		<p class="copyright">© 2002-<span id="year">2025</span> Sam Isgrove</p>
+		<div class="webring">
+			<a class="webring-index" href="https://matchamonday.net">Matcha Monday Webring</a>
+			<div class="webring-picker">
+				<span id="previous"><i>Loading…</i></span>
+				<span class="divider"></span>
+				<span id="next"><i>Loading…</i></span>
+			</div>
+		</div>
+		<p class="credit">
+			Header: Claude Monet, <a href="https://www.metmuseum.org/art/collection/search/437107"><i>Landscape: The Parc
+					Monceau</i></a>, 1876. The Met, New York. Public domain.
+		</p>
+		<p class="copyright">© 2002–<span id="year">2026</span> Sam Isgrove</p>
 	</footer>
 </body>
 
@@ -107,7 +109,8 @@
 		for (const anchor of allAnchors) {
 			const favicon = document.createElement('img');
 			// TODO: replace google static with something else
-			favicon.src = `https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=16&url=${anchor.href}`;
+			favicon.src = `https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=32&url=${anchor.href}`;
+			favicon.alt = '';
 			anchor.insertBefore(favicon, anchor.firstChild);
 		}
 	});
